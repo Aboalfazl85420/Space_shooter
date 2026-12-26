@@ -1,3 +1,5 @@
+// Author: ALDA alda.2006hp@gmail.com
+
 // CONFIGURATION & CONSTANTS
 
 const WIDTH = 1525;
