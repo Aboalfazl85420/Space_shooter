@@ -1,0 +1,187 @@
+@font-face {
+    font-family: "SS";
+    src: url(../Font/kenvector_future.ttf);
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "SS";
+}
+
+#gameArea {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-image: url(../Files/Backgrounds/black.png);
+    animation: MB infinite 13s linear;
+    overflow: hidden;
+    /* cursor: none; */
+}
+
+@keyframes MB {
+    from {
+        background-position: 0% 0%;
+    }
+
+    to {
+        background-position: 0% 100%;
+    }
+}
+
+.record {
+    color: white;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 25px;
+}
+
+.player,
+.flame,
+.enemy,
+.bullet,
+.enemyBullet,
+.powerUp,
+.lifeIcon,
+.damgeShip,
+.Sbullet,
+.boss {
+    position: absolute;
+    background-size: 100% 100%;
+}
+
+.boss{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-image: url(../Files/PNG/playerShip1_red.png);
+    transform: rotate(180deg);
+    background-size: 100% 100%;
+}
+
+.damgeShip {
+    width: 50px;
+    height: 50px;
+    z-index: 20;
+}
+
+.player {
+    width: 50px;
+    height: 50px;
+    background-image: url(../Files/PNG/playerShip1_blue.png);
+    background-size: 100% 100%;
+    z-index: 10;
+}
+
+.player.shielded {
+    box-shadow: 0 0 12px 6px #4ad0ff;
+    border-radius: 50%;
+}
+
+.flame {
+    width: 12px;
+    height: 20px;
+    background-size: 100% 100%;
+    /* z-index: -1; */
+}
+
+.enemy {
+    width: 40px;
+    height: 40px;
+    background-size: 100% 100%;
+}
+
+.bullet {
+    width: 6px;
+    height: 16px;
+    background-image: url(../Files/PNG/Lasers/laserBlue01.png);
+    background-size: 100% 100%;
+}
+
+.Sbullet {
+    width: 6px;
+    height: 16px;
+    background-image: url(../Files/PNG/Lasers/laserGreen08.png);
+    background-size: 100% 100%;
+}
+
+.enemyBullet {
+    width: 6px;
+    height: 16px;
+    background-image: url(../Files/PNG/Lasers/laserRed05.png);
+    background-size: 100% 100%;
+}
+
+.powerUp {
+    width: 28px;
+    height: 28px;
+    background-size: 100% 100%;
+}
+
+#hud {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+}
+
+.lifeIcon {
+    width: 20px;
+    height: 20px;
+    position: relative;
+    display: inline-block;
+    margin-top: 4px;
+    background-size: 100% 100%;
+    z-index: 10;
+}
+
+#gameOver {
+    position: absolute;
+    top: 260px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    display: none;
+    z-index: 10;
+}
+
+#upgradeBox {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    z-index: 20;
+}
+
+.upgradeOption {
+    width: 90px;
+    height: 90px;
+    background-size: 100% 100%;
+    border: 3px solid white;
+    border-radius: 12px;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.upgradeOption:hover {
+    border-color: #4ad0ff;
+    background-color: rgba(74, 208, 255, 0.15);
+}
+
+#SB{
+    position: absolute;
+    top: 8px;
+    left: 160px;
+    color: #7cfc00;
+    font-size: 20px;
+    z-index: 10px;
+}
